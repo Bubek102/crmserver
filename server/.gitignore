@@ -1,0 +1,16 @@
+# Backupy bazy danych
+backups/
+*.sql
+
+# Logi
+*.log
+
+# Zmienne środowiskowe
+.env
+
+# Node modules
+node_modules/
+
+# Pliki tymczasowe
+*.tmp
+*.temp 

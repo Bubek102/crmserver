@@ -1,0 +1,6 @@
+Zdarzenie,LAT,LON,Data,Czas,Okres (komentarz),Okolice,Przebieg (km),id
+Włączony zapłon,51.280611,22.580806,2025-07-01,06:44:34,,Kosynierów 66, Lubli,0,54E7
+Postój,51.280611,22.580806,2025-07-01,06:44:34,3m 09s,Kosynierów 66, Lubli,0,54E7
+Jazda,51.280611,22.580806,2025-07-01,06:47:43,25m 01s,odl: 17,0km, śr.pręd.,0,54E7
+Postój,51.352472,22.740250,2025-07-01,07:12:44,5m 59s,Jawidz 5, Jawidz,17,54E7
+Jazda,51.353444,22.743222,2025-07-01,07:18:43,12m 07s,odl: 7,0km, śr.pręd. 3,17,54E7 
